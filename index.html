@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M R Uday Kiran | Portfolio</title>
+<meta name="description" content="Projects of M R Uday Kiran in computer vision, data science and web development.">
+<meta property="og:title" content="M R Uday Kiran | Portfolio">
+<meta property="og:description" content="Projects in computer vision, data science and web development.">
+<meta property="og:image" content="https://uday935313-png.github.io/images/solar.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2314342b'/><text x='16' y='22' text-anchor='middle' font-family='Arial' font-weight='700' font-size='16' fill='%23f5b81c'>UK</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="#top">M R Uday Kiran</a>
+  <nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="https://github.com/uday935313-png">GitHub</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>Computer vision and data science, from the data to the web page</h1>
+    <p>Hi, I'm M R Uday Kiran. These projects cover solar panel inspection with a Raspberry Pi, machine learning and
+    full web applications.</p>
+    <p class="buttons"><a class="button main" href="#projects">See the projects</a><a class="button" href="https://github.com/uday935313-png">Open GitHub</a></p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <img src="images/solar.webp" width="1280" height="800" alt="Website with photos of solar panels, each marked clean or dirty">
+      <div>
+        <h3>Solar Panel Inspection</h3>
+        <p>A camera and a Raspberry Pi check whether solar panels are clean or dirty. A website shows every panel, its
+        history and how sure the model is.</p>
+        <ul>
+          <li>Results wait on the Raspberry Pi when the network is down</li>
+          <li>Doubtful results ask a person to look</li>
+          <li>The picture shows demo data</li>
+        </ul>
+        <p class="tools">Next.js, TypeScript, Flask, SQLite, YOLO, Raspberry Pi</p>
+        <a href="https://github.com/uday935313-png/solar-inspection">Code of Solar Panel Inspection</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <img src="images/scan.webp" width="691" height="486" loading="lazy" alt="Photo of a broken solar panel, marked Defective with 80.4% confidence">
+      <div>
+        <h3>AeroVision AI</h3>
+        <p>Upload a photo of solar panels, and a YOLOv8 model looks for dust, bird droppings, snow and damage. It gives a
+        risk level and a PDF report.</p>
+        <ul>
+          <li>Recognises seven classes, healthy panels included</li>
+          <li>The same scanner is part of Solar Panel Inspection, shown here</li>
+        </ul>
+        <p class="tools">Next.js, TypeScript, Flask, YOLOv8, OpenCV</p>
+        <a href="https://github.com/uday935313-png/Aerovision_AI">Code of AeroVision AI</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <img src="images/tumour.webp" width="926" height="588" loading="lazy" alt="Chart: malignant tumours are usually larger than benign ones, but the groups overlap">
+      <div>
+        <h3>Tumour Classifier</h3>
+        <p>A learning project about the whole path of machine learning: comparing models, avoiding data leakage, choosing
+        a threshold, and an app to try the model.</p>
+        <ul>
+          <li>Finds 41 of 42 cancers in the last test, with 3 false alarms</li>
+          <li>Explains why accuracy alone is not enough</li>
+        </ul>
+        <p class="tools">Python, pandas, scikit-learn, Streamlit</p>
+        <a href="https://github.com/uday935313-png/tumour-classifier">Code of Tumour Classifier</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <img src="images/yojane.webp" width="1280" height="800" loading="lazy" alt="Start page of Yojane Mitra">
+      <div>
+        <h3>Yojane Mitra</h3>
+        <p>A chat in English and Kannada that finds government schemes a person may qualify for, with the documents they
+        need and links to the official sources.</p>
+        <ul>
+          <li>26 Central and Karnataka schemes, by text or voice</li>
+          <li>Fixed rules decide who qualifies, never the AI</li>
+        </ul>
+        <p class="tools">FastAPI, PostgreSQL, pgvector, JavaScript, Gemini, Groq</p>
+        <a href="https://yojane-mitra.vercel.app">Open Yojane Mitra</a>
+      </div>
+    </article>
+
+    <article class="project text">
+      <div>
+        <h3>WorkTap</h3>
+        <p>A marketplace for temporary jobs. Local businesses post short jobs, and workers nearby apply.</p>
+        <ul>
+          <li>Workers are paid directly through UPI, so the platform never holds money</li>
+          <li>Check-in with a one-time code, ratings and disputes</li>
+        </ul>
+        <p class="tools">Flask, PostgreSQL, Docker. The code is private.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills used in these projects</h2>
+    <dl>
+      <div><dt>Computer vision</dt><dd>YOLO, OpenCV</dd></div>
+      <div><dt>Data science</dt><dd>pandas, scikit-learn, Matplotlib, Streamlit</dd></div>
+      <div><dt>Backend and data</dt><dd>Python, Flask, FastAPI, PostgreSQL, SQLite, Docker</dd></div>
+      <div><dt>Frontend</dt><dd>TypeScript, JavaScript, React, Next.js, Tailwind CSS</dd></div>
+      <div><dt>Hardware</dt><dd>Raspberry Pi, RGB camera</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer><p>M R Uday Kiran</p><a href="https://github.com/uday935313-png">github.com/uday935313-png</a></footer>
+</body>
+</html>
