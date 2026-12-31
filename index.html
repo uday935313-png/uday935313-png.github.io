@@ -14,15 +14,15 @@
 <body>
 <header>
   <a class="name" href="#top">M R Uday Kiran</a>
-  <nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="https://github.com/uday935313-png">GitHub</a></nav>
+  <nav><a href="#projects">Projects</a><a href="#about">Experience</a><a href="https://github.com/uday935313-png">GitHub</a></nav>
 </header>
 
 <main id="top">
   <section class="hero">
     <h1>Computer vision and data science, from the data to the web page</h1>
-    <p>Hi, I'm M R Uday Kiran. These projects cover solar panel inspection with a Raspberry Pi, machine learning and
-    full web applications.</p>
-    <p class="buttons"><a class="button main" href="#projects">See the projects</a><a class="button" href="https://github.com/uday935313-png">Open GitHub</a></p>
+    <p>I'm M R Uday Kiran, a computer science student at RNS Institute of Technology, Bengaluru. I interned in autonomous
+    drones and computer vision, and I'm interested in AI, machine learning and software engineering roles.</p>
+    <p class="buttons"><a class="button main" href="#projects">See the projects</a><a class="button" href="mailto:uday935313@gmail.com">Email me</a><a class="button" href="https://www.linkedin.com/in/uday-kiran-5697543a">LinkedIn</a></p>
   </section>
 
   <section id="projects">
@@ -32,12 +32,11 @@
       <img src="images/solar.webp" width="1280" height="800" alt="Website with photos of solar panels, each marked clean or dirty">
       <div>
         <h3>Solar Panel Inspection</h3>
-        <p>A camera and a Raspberry Pi check whether solar panels are clean or dirty. A website shows every panel, its
-        history and how sure the model is.</p>
+        <p>An automated inspection system for photovoltaic panels, in development. An RGB camera and a Raspberry Pi classify each panel as clean or soiled on site, and a web dashboard reports panel condition, inspection history and model confidence.</p>
         <ul>
-          <li>Results wait on the Raspberry Pi when the network is down</li>
-          <li>Doubtful results ask a person to look</li>
-          <li>The picture shows demo data</li>
+          <li>Stores results on the device and sends them when the network returns</li>
+          <li>Refers low-confidence results for manual review</li>
+          <li>The image shows demonstration data</li>
         </ul>
         <p class="tools">Next.js, TypeScript, Flask, SQLite, YOLO, Raspberry Pi</p>
         <a href="https://github.com/uday935313-png/solar-inspection">Code of Solar Panel Inspection</a>
@@ -45,17 +44,17 @@
     </article>
 
     <article class="project">
-      <img src="images/scan.webp" width="691" height="486" loading="lazy" alt="Photo of a broken solar panel, marked Defective with 80.4% confidence">
+      <img src="images/yojane.webp" width="1280" height="800" loading="lazy" alt="Start page of Yojane Mitra">
       <div>
-        <h3>AeroVision AI</h3>
-        <p>Upload a photo of solar panels, and a YOLOv8 model looks for dust, bird droppings, snow and damage. It gives a
-        risk level and a PDF report.</p>
+        <h3>Yojane Mitra</h3>
+        <p>A chat in English and Kannada that finds government schemes a person may qualify for, with the documents they
+        need and links to the official sources.</p>
         <ul>
-          <li>Recognises seven classes, healthy panels included</li>
-          <li>The same scanner is part of Solar Panel Inspection, shown here</li>
+          <li>26 Central and Karnataka schemes, by text or voice</li>
+          <li>Fixed rules decide who qualifies, never the AI</li>
         </ul>
-        <p class="tools">Next.js, TypeScript, Flask, YOLOv8, OpenCV</p>
-        <a href="https://github.com/uday935313-png/Aerovision_AI">Code of AeroVision AI</a>
+        <p class="tools">FastAPI, PostgreSQL, pgvector, JavaScript, Gemini, Groq</p>
+        <a href="https://yojane-mitra.vercel.app">Open Yojane Mitra</a>
       </div>
     </article>
 
@@ -75,45 +74,61 @@
     </article>
 
     <article class="project">
-      <img src="images/yojane.webp" width="1280" height="800" loading="lazy" alt="Start page of Yojane Mitra">
-      <div>
-        <h3>Yojane Mitra</h3>
-        <p>A chat in English and Kannada that finds government schemes a person may qualify for, with the documents they
-        need and links to the official sources.</p>
-        <ul>
-          <li>26 Central and Karnataka schemes, by text or voice</li>
-          <li>Fixed rules decide who qualifies, never the AI</li>
-        </ul>
-        <p class="tools">FastAPI, PostgreSQL, pgvector, JavaScript, Gemini, Groq</p>
-        <a href="https://yojane-mitra.vercel.app">Open Yojane Mitra</a>
-      </div>
-    </article>
-
-    <article class="project text">
+      <img src="images/worktap.webp" width="1280" height="730" loading="lazy" alt="Start page of WorkTap">
       <div>
         <h3>WorkTap</h3>
-        <p>A marketplace for temporary jobs. Local businesses post short jobs, and workers nearby apply.</p>
+        <p>Team project. A marketplace for temporary jobs: local businesses post short jobs, and workers nearby apply.</p>
         <ul>
-          <li>Workers are paid directly through UPI, so the platform never holds money</li>
+          <li>Direct UPI payment, 30% in advance and 70% on completion</li>
           <li>Check-in with a one-time code, ratings and disputes</li>
         </ul>
         <p class="tools">Flask, PostgreSQL, Docker. The code is private.</p>
       </div>
     </article>
+
+    <article class="project">
+      <img src="images/scan.webp" width="691" height="486" loading="lazy" alt="Photo of a broken solar panel, marked Defective with 80.4% confidence">
+      <div>
+        <h3>AeroVision AI</h3>
+        <p>Upload a photo of solar panels, and a YOLOv8 model looks for dust, bird droppings, snow and damage. It gives a
+        risk level and a PDF report.</p>
+        <ul>
+          <li>Recognises seven classes, healthy panels included</li>
+          <li>The same scanner is part of Solar Panel Inspection, shown here</li>
+        </ul>
+        <p class="tools">Next.js, TypeScript, Flask, YOLOv8, OpenCV</p>
+        <a href="https://github.com/uday935313-png/Aerovision_AI">Code of AeroVision AI</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="about">
+    <h2>Experience and education</h2>
+    <h3>AI Intern, Vaayun Drone Technologies</h3>
+    <p class="when">Bengaluru, February to May 2026</p>
+    <ul>
+      <li>Built Python applications for autonomous drones, with machine learning and computer vision</li>
+      <li>Trained YOLO object detection models for drone images, reaching 80 to 85% accuracy</li>
+      <li>Took part in more than 500 flight tests</li>
+    </ul>
+    <h3>B.E. in Computer Science, RNS Institute of Technology</h3>
+    <p class="when">Bengaluru, 2023 to present</p>
+    <h3>Certifications</h3>
+    <p>SAP: Generative AI Developer. Be10X: AI Tools.</p>
   </section>
 
   <section id="skills">
-    <h2>Skills used in these projects</h2>
+    <h2>Skills</h2>
     <dl>
       <div><dt>Computer vision</dt><dd>YOLO, OpenCV</dd></div>
       <div><dt>Data science</dt><dd>pandas, scikit-learn, Matplotlib, Streamlit</dd></div>
       <div><dt>Backend and data</dt><dd>Python, Flask, FastAPI, PostgreSQL, SQLite, Docker</dd></div>
       <div><dt>Frontend</dt><dd>TypeScript, JavaScript, React, Next.js, Tailwind CSS</dd></div>
-      <div><dt>Hardware</dt><dd>Raspberry Pi, RGB camera</dd></div>
+      <div><dt>Hardware</dt><dd>Raspberry Pi, Arduino Uno, RGB camera, drones</dd></div>
     </dl>
   </section>
 </main>
 
-<footer><p>M R Uday Kiran</p><a href="https://github.com/uday935313-png">github.com/uday935313-png</a></footer>
+<footer><p>M R Uday Kiran</p><p><a href="mailto:uday935313@gmail.com">Email</a> <a href="https://www.linkedin.com/in/uday-kiran-5697543a">LinkedIn</a> <a href="https://github.com/uday935313-png">GitHub</a></p></footer>
 </body>
 </html>

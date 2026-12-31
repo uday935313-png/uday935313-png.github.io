@@ -19,7 +19,7 @@ h3 { font-size: 1.5rem; }
 .button { padding: 11px 22px; border: 1px solid #7f9990; border-radius: 8px; color: #fff; font-size: 1rem; font-weight: 600; text-decoration: none; }
 .button.main { background: var(--sun); border-color: var(--sun); color: #1b1b12; }
 .button:hover { border-color: #fff; }
-#projects, #skills { padding-block: clamp(48px, 7vw, 84px); }
+#projects, #skills, #about { padding-block: clamp(48px, 7vw, 84px); }
 .project { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(24px, 4vw, 52px); align-items: center; padding-block: 40px; border-bottom: 1px solid var(--line); }
 .project:last-child { border: 0; padding-bottom: 0; }
 .project.text { grid-template-columns: 1fr; }
@@ -30,6 +30,12 @@ h3 { font-size: 1.5rem; }
 .project li { margin-bottom: 4px; }
 .tools { color: var(--soft); font-size: .95rem; }
 .project a { display: inline-block; padding-block: 6px; color: #17604a; font-weight: 600; }
+#about { padding-top: 0; }
+#about h3 { margin-top: 28px; font-size: 1.25rem; }
+#about p, #about ul { margin: 6px 0; }
+#about ul { padding-left: 1.1em; }
+#about li { margin-bottom: 4px; }
+.when { color: var(--soft); }
 #skills { background: #f1efe3; }
 dl { margin: 26px 0 0; }
 dl div { display: grid; grid-template-columns: 13em 1fr; gap: 4px 20px; padding-block: 13px; border-top: 1px solid #d6d3c0; }
@@ -37,6 +43,7 @@ dt { font-weight: 600; }
 dd { margin: 0; color: var(--soft); }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 26px; background: var(--green); color: #fff; }
 footer p { margin: 0; }
+footer p:last-child { display: flex; gap: 20px; }
 footer a { color: #fff; }
 a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
 @media (max-width: 760px) { .project { grid-template-columns: 1fr; } dl div { grid-template-columns: 1fr; } }
