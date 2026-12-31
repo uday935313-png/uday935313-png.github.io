@@ -3,132 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>M R Uday Kiran | Portfolio</title>
-<meta name="description" content="Projects of M R Uday Kiran in computer vision, data science and web development.">
+<title>M R Uday Kiran | Computer vision and backend</title>
+<meta name="description" content="M R Uday Kiran, computer science student in Bengaluru. Projects in computer vision, backend development and data science.">
 <meta property="og:title" content="M R Uday Kiran | Portfolio">
-<meta property="og:description" content="Projects in computer vision, data science and web development.">
+<meta property="og:description" content="Projects in computer vision, backend development and data science.">
 <meta property="og:image" content="https://uday935313-png.github.io/images/solar.webp">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2314342b'/><text x='16' y='22' text-anchor='middle' font-family='Arial' font-weight='700' font-size='16' fill='%23f5b81c'>UK</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23102a6b'/><text x='16' y='22' text-anchor='middle' font-family='Arial' font-weight='700' font-size='16' fill='%23ffc53d'>UK</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#projects">Skip to projects</a>
 <header>
-  <a class="name" href="#top">M R Uday Kiran</a>
-  <nav><a href="#projects">Projects</a><a href="#about">Experience</a><a href="https://github.com/uday935313-png">GitHub</a></nav>
+  <a class="name" href="#top">Uday Kiran</a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main id="top">
-  <section class="hero">
-    <h1>Computer vision and data science, from the data to the web page</h1>
+<section class="hero">
+  <div class="intro">
+    <h1>I build computer vision and the software around it.</h1>
     <p>I'm M R Uday Kiran, a computer science student at RNS Institute of Technology, Bengaluru. I interned in autonomous
-    drones and computer vision, and I'm interested in AI, machine learning and software engineering roles.</p>
-    <p class="buttons"><a class="button main" href="#projects">See the projects</a><a class="button" href="mailto:uday935313@gmail.com">Email me</a><a class="button" href="https://www.linkedin.com/in/uday-kiran-5697543a">LinkedIn</a></p>
-  </section>
+    drones and I'm looking for AI, machine learning and software engineering roles.</p>
+    <p class="buttons"><a class="button main" href="#projects">See my projects</a><a class="button" href="https://github.com/uday935313-png">GitHub</a><a class="button" href="https://www.linkedin.com/in/uday-kiran-5697543a">LinkedIn</a></p>
+  </div>
+  <div class="scan">
+    <div class="field" aria-hidden="true"><div class="array" id="array"></div>
+      <svg class="drone" id="drone" viewBox="0 0 120 60"><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M22 20 48 32M98 20 72 32M22 20v-7M98 20v-7"/><path class="rotor" d="M4 12h36M80 12h36"/></g><rect x="44" y="24" width="32" height="18" rx="7" fill="#fff"/><circle cx="60" cy="40" r="6" fill="#102a6b" stroke="#ffc53d" stroke-width="3"/></svg>
+    </div>
+    <p class="status"><span id="status">A drone checks solar panels for dirt.</span> <button id="pause" type="button" hidden>Pause</button></p>
+  </div>
+</section>
 
-  <section id="projects">
-    <h2>Projects</h2>
-
-    <article class="project">
-      <img src="images/solar.webp" width="1280" height="800" alt="Website with photos of solar panels, each marked clean or dirty">
-      <div>
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="wide solar">
+      <div class="text">
         <h3>Solar Panel Inspection</h3>
-        <p>An automated inspection system for photovoltaic panels, in development. An RGB camera and a Raspberry Pi classify each panel as clean or soiled on site, and a web dashboard reports panel condition, inspection history and model confidence.</p>
-        <ul>
-          <li>Stores results on the device and sends them when the network returns</li>
-          <li>Refers low-confidence results for manual review</li>
-          <li>The image shows demonstration data</li>
-        </ul>
+        <p>An automated inspection system for photovoltaic panels, in development. An RGB camera and a Raspberry Pi
+        classify each panel as clean or soiled on site, and a web dashboard reports panel condition, inspection history
+        and model confidence.</p>
+        <p>Results are stored on the device when the network is down, and low-confidence results are referred for manual
+        review.</p>
         <p class="tools">Next.js, TypeScript, Flask, SQLite, YOLO, Raspberry Pi</p>
-        <a href="https://github.com/uday935313-png/solar-inspection">Code of Solar Panel Inspection</a>
+        <a class="go" href="https://github.com/uday935313-png/solar-inspection">View the solar code</a>
       </div>
+      <figure><img src="images/solar.webp" width="1280" height="800" alt="Dashboard with photos of solar panels, each marked clean or dirty"><figcaption>Dashboard with demonstration data</figcaption></figure>
     </article>
 
-    <article class="project">
-      <img src="images/yojane.webp" width="1280" height="800" loading="lazy" alt="Start page of Yojane Mitra">
-      <div>
+    <article class="wide yojane">
+      <div class="text">
         <h3>Yojane Mitra</h3>
         <p>A chat in English and Kannada that finds government schemes a person may qualify for, with the documents they
         need and links to the official sources.</p>
-        <ul>
-          <li>26 Central and Karnataka schemes, by text or voice</li>
-          <li>Fixed rules decide who qualifies, never the AI</li>
-        </ul>
+        <p>It covers 26 Central and Karnataka schemes, by text or voice. Fixed rules decide who qualifies, never the
+        AI.</p>
         <p class="tools">FastAPI, PostgreSQL, pgvector, JavaScript, Gemini, Groq</p>
-        <a href="https://yojane-mitra.vercel.app">Open Yojane Mitra</a>
+        <a class="go" href="https://yojane-mitra.vercel.app">Try Yojane Mitra</a>
       </div>
+      <figure><img src="images/yojane.webp" width="1280" height="800" loading="lazy" alt="Start page of Yojane Mitra with its chat open"></figure>
     </article>
 
-    <article class="project">
-      <img src="images/tumour.webp" width="926" height="588" loading="lazy" alt="Chart: malignant tumours are usually larger than benign ones, but the groups overlap">
-      <div>
+    <article class="tumour">
+      <figure><img src="images/tumour.webp" width="926" height="588" loading="lazy" alt="Chart: malignant tumours are usually larger than benign ones, but the groups overlap"></figure>
+      <div class="text">
         <h3>Tumour Classifier</h3>
-        <p>A learning project about the whole path of machine learning: comparing models, avoiding data leakage, choosing
-        a threshold, and an app to try the model.</p>
-        <ul>
-          <li>Finds 41 of 42 cancers in the last test, with 3 false alarms</li>
-          <li>Explains why accuracy alone is not enough</li>
-        </ul>
+        <p>A learning project on the whole path of machine learning, from data to app. The chosen model finds 41 of 42
+        cancers in the last test, with 3 false alarms.</p>
         <p class="tools">Python, pandas, scikit-learn, Streamlit</p>
-        <a href="https://github.com/uday935313-png/tumour-classifier">Code of Tumour Classifier</a>
+        <a class="go" href="https://github.com/uday935313-png/tumour-classifier">View the classifier code</a>
       </div>
     </article>
 
-    <article class="project">
-      <img src="images/worktap.webp" width="1280" height="730" loading="lazy" alt="Start page of WorkTap">
-      <div>
+    <article class="worktap">
+      <figure><img src="images/worktap.webp" width="1280" height="730" loading="lazy" alt="Start page of WorkTap"></figure>
+      <div class="text">
         <h3>WorkTap</h3>
-        <p>Team project. A marketplace for temporary jobs: local businesses post short jobs, and workers nearby apply.</p>
-        <ul>
-          <li>Direct UPI payment, 30% in advance and 70% on completion</li>
-          <li>Check-in with a one-time code, ratings and disputes</li>
-        </ul>
-        <p class="tools">Flask, PostgreSQL, Docker. The code is private.</p>
+        <p>Team project. Local businesses post short jobs and workers nearby apply. Workers check in with a one-time code
+        and are paid directly through UPI.</p>
+        <p class="tools">Flask, PostgreSQL, Redis, Docker. The code is private.</p>
       </div>
     </article>
 
-    <article class="project">
-      <img src="images/scan.webp" width="691" height="486" loading="lazy" alt="Photo of a broken solar panel, marked Defective with 80.4% confidence">
-      <div>
+    <article class="wide aero">
+      <div class="text">
         <h3>AeroVision AI</h3>
-        <p>Upload a photo of solar panels, and a YOLOv8 model looks for dust, bird droppings, snow and damage. It gives a
-        risk level and a PDF report.</p>
-        <ul>
-          <li>Recognises seven classes, healthy panels included</li>
-          <li>The same scanner is part of Solar Panel Inspection, shown here</li>
-        </ul>
+        <p>Upload a photo of solar panels, and a YOLOv8 model looks for dust, bird droppings, snow and damage. It marks
+        what it finds, gives a risk level and makes a PDF report.</p>
         <p class="tools">Next.js, TypeScript, Flask, YOLOv8, OpenCV</p>
-        <a href="https://github.com/uday935313-png/Aerovision_AI">Code of AeroVision AI</a>
+        <a class="go" href="https://github.com/uday935313-png/Aerovision_AI">View the AeroVision code</a>
       </div>
+      <figure><img src="images/scan.webp" width="679" height="472" loading="lazy" alt="Photo of a broken solar panel, marked Defective with 80.4% confidence"><figcaption>The same scanner inside Solar Panel Inspection</figcaption></figure>
     </article>
-  </section>
+  </div>
+</section>
 
-  <section id="about">
-    <h2>Experience and education</h2>
-    <h3>AI Intern, Vaayun Drone Technologies</h3>
-    <p class="when">Bengaluru, February to May 2026</p>
-    <ul>
-      <li>Built Python applications for autonomous drones, with machine learning and computer vision</li>
-      <li>Trained YOLO object detection models for drone images, reaching 80 to 85% accuracy</li>
-      <li>Took part in more than 500 flight tests</li>
-    </ul>
-    <h3>B.E. in Computer Science, RNS Institute of Technology</h3>
-    <p class="when">Bengaluru, 2023 to present</p>
-    <h3>Certifications</h3>
-    <p>SAP: Generative AI Developer. Be10X: AI Tools.</p>
-  </section>
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Backend and data</h3>
+      <ul class="chips"><li><img src="images/icons/python.svg" alt="" width="18" height="18">Python</li><li><img src="images/icons/fastapi.svg" alt="" width="18" height="18">FastAPI</li><li><img src="images/icons/flask.svg" alt="" width="18" height="18">Flask</li><li>REST APIs</li><li><img src="images/icons/pydantic.svg" alt="" width="18" height="18">Pydantic</li><li><img src="images/icons/sqlalchemy.svg" alt="" width="18" height="18">SQLAlchemy</li><li><img src="images/icons/pytest.svg" alt="" width="18" height="18">pytest</li><li><img src="images/icons/docker.svg" alt="" width="18" height="18">Docker</li><li><img src="images/icons/git.svg" alt="" width="18" height="18">Git</li></ul>
+      <h4>Databases</h4>
+      <ul class="chips"><li>SQL</li><li><img src="images/icons/postgresql.svg" alt="" width="18" height="18">PostgreSQL</li><li><img src="images/icons/sqlite.svg" alt="" width="18" height="18">SQLite</li><li><img src="images/icons/redis.svg" alt="" width="18" height="18">Redis</li><li>pgvector</li><li>Schema migrations</li></ul></div>
+    <div><h3>Frontend</h3>
+      <ul class="chips"><li><img src="images/icons/html5.svg" alt="" width="18" height="18">HTML</li><li><img src="images/icons/css.svg" alt="" width="18" height="18">CSS</li><li><img src="images/icons/javascript.svg" alt="" width="18" height="18">JavaScript</li><li><img src="images/icons/typescript.svg" alt="" width="18" height="18">TypeScript</li><li><img src="images/icons/react.svg" alt="" width="18" height="18">React</li><li><img src="images/icons/nextdotjs.svg" alt="" width="18" height="18">Next.js</li><li><img src="images/icons/tailwindcss.svg" alt="" width="18" height="18">Tailwind CSS</li></ul></div>
+    <div><h3>Data science</h3>
+      <ul class="chips"><li><img src="images/icons/pandas.svg" alt="" width="18" height="18">pandas</li><li><img src="images/icons/numpy.svg" alt="" width="18" height="18">NumPy</li><li><img src="images/icons/scikitlearn.svg" alt="" width="18" height="18">scikit-learn</li><li>Matplotlib</li><li><img src="images/icons/streamlit.svg" alt="" width="18" height="18">Streamlit</li><li>Model evaluation</li><li>Recommendation systems</li><li>Generative AI</li><li>RAG</li><li><img src="images/icons/googlegemini.svg" alt="" width="18" height="18">Gemini API</li></ul></div>
+    <div><h3>Computer vision</h3>
+      <ul class="chips"><li>YOLOv8</li><li><img src="images/icons/opencv.svg" alt="" width="18" height="18">OpenCV</li><li><img src="images/icons/pytorch.svg" alt="" width="18" height="18">PyTorch</li><li>Object detection</li><li>Image preprocessing</li><li>Model training</li></ul></div>
+    <div><h3>Embedded systems</h3>
+      <ul class="chips"><li><img src="images/icons/raspberrypi.svg" alt="" width="18" height="18">Raspberry Pi</li><li><img src="images/icons/arduino.svg" alt="" width="18" height="18">Arduino Uno</li><li>RGB camera</li><li>Drone configuration</li><li>Flight operations</li></ul></div>
+  </div>
+</section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <dl>
-      <div><dt>Computer vision</dt><dd>YOLO, OpenCV</dd></div>
-      <div><dt>Data science</dt><dd>pandas, scikit-learn, Matplotlib, Streamlit</dd></div>
-      <div><dt>Backend and data</dt><dd>Python, Flask, FastAPI, PostgreSQL, SQLite, Docker</dd></div>
-      <div><dt>Frontend</dt><dd>TypeScript, JavaScript, React, Next.js, Tailwind CSS</dd></div>
-      <div><dt>Hardware</dt><dd>Raspberry Pi, Arduino Uno, RGB camera, drones</dd></div>
-    </dl>
-  </section>
+<section id="experience">
+  <h2>Experience and education</h2>
+  <ol class="line">
+    <li><p class="when">February to May 2026</p><div><h3>AI Intern, Vaayun Drone Technologies, Bengaluru</h3>
+      <ul><li>Reached 80 to 85% accuracy on drone images by training and tuning YOLO object detection models</li>
+      <li>Checked the models in the real world through more than 500 flight tests</li>
+      <li>Built Python applications for autonomous drones that combine machine learning and live data</li></ul></div></li>
+    <li><p class="when">2023 to present</p><div><h3>B.E. in Computer Science, RNS Institute of Technology, Bengaluru</h3></div></li>
+    <li><p class="when">Certifications</p><div><h3>SAP: Generative AI Developer</h3><h3>Be10X: AI Tools</h3></div></li>
+  </ol>
+</section>
+
+<section id="contact">
+  <h2>Hiring for AI or software? Let's talk.</h2>
+  <p class="buttons"><a class="button dark" href="mailto:uday935313@gmail.com">uday935313@gmail.com</a><a class="button" href="https://www.linkedin.com/in/uday-kiran-5697543a">LinkedIn</a><a class="button" href="https://github.com/uday935313-png">GitHub</a></p>
+</section>
 </main>
-
-<footer><p>M R Uday Kiran</p><p><a href="mailto:uday935313@gmail.com">Email</a> <a href="https://www.linkedin.com/in/uday-kiran-5697543a">LinkedIn</a> <a href="https://github.com/uday935313-png">GitHub</a></p></footer>
+<footer>M R Uday Kiran, Bengaluru</footer>
+<script src="scan.js"></script>
 </body>
 </html>
